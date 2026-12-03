@@ -37,7 +37,7 @@ export default function Experience() {
                   <div>
                     <h3 className="text-lg font-bold dark:text-white text-slate-900 leading-snug">{job.role}</h3>
                     <p className="text-sm font-semibold dark:text-slate-300 text-slate-700">
-                      {job.company} · {job.location}
+                      {[job.company, job.location].filter(Boolean).join(' · ')}
                     </p>
                   </div>
                 </div>

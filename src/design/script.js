@@ -418,7 +418,7 @@ layoutHS();
       '  cv                link to my CV',
       '  hire              the shortcut',
       '  clear             clear the screen'].join('\n')),
-    whoami: () => print('Hussain Ali. Full-stack software engineer from Aali, Bahrain.\nB.S. Computer Science, University of Bahrain (2022–2026). Trained at Reboot Coding Institute (01 Edu), with Java and Mobile specializations.\nI build web and mobile apps end to end and ship them with tests, docs and CI.'),
+    whoami: () => print('Hussain Ali. Software engineer at Noor Al Qalam, from Aali, Bahrain.\nB.S. Computer Science, University of Bahrain (2022–2026). Trained at Reboot Coding Institute (01 Edu), with Java and Mobile specializations.\nI build web and mobile apps end to end and ship them with tests, docs and CI.'),
     ls: (arg) => {
       const q = (arg || '').toLowerCase();
       const list = q ? ALL.filter(p => (p.t + ' ' + p.c + ' ' + p.s).toLowerCase().includes(q)) : ALL;
@@ -432,7 +432,8 @@ layoutHS();
       print(`<span class="h">${esc(p.t)}</span>  [${esc(p.c)}]\n${esc(p.d)}\n<span class="c">${esc(p.s)}</span>${p.u ? `\n<a href="${p.u}" target="_blank" rel="noopener">${esc(p.u)}</a>` : ''}`);
     },
     skills: () => print(STACK.map(([h, s]) => `<span class="h">${h.padEnd(26, ' ')}</span>${s.join(', ')}`).join('\n')),
-    experience: () => print('<span class="h">2026</span>  IT Intern, Canvas Design Studio. Flutter + Firebase booking app, data model, handover docs.\n<span class="h">    </span>  Reboot Coding Institute (01 Edu). Full-stack program, Java and Mobile tracks.\n<span class="h">2022–2026</span>  B.S. Computer Science, University of Bahrain. Senior project: SooQna.'),
+    experience: () => print('<span class="h">Now</span>        Software Engineer, Noor Al Qalam. Since December 2026.
+<span class="h">2026</span>       IT Intern, Canvas Design Studio. Flutter + Firebase booking app, data model, handover docs.\n<span class="h">    </span>       Reboot Coding Institute (01 Edu). Full-stack program, Java and Mobile tracks.\n<span class="h">2022–2026</span>  B.S. Computer Science, University of Bahrain. Senior project: SooQna.'),
     contact: () => print('email     hussainali04.dev@gmail.com\nlinkedin  <a href="https://www.linkedin.com/in/hussain-work" target="_blank" rel="noopener">linkedin.com/in/hussain-work</a>\ngithub    <a href="https://github.com/hussainwork" target="_blank" rel="noopener">github.com/hussainwork</a>'),
     cv: () => print('<a href="https://hussainwork.github.io/portfolio/Hussain_Ali_CV.pdf" target="_blank" rel="noopener">Hussain_Ali_CV.pdf</a>  (opens in a new tab)'),
     hire: () => { print('Excellent decision. Taking you to the contact section…', 'p'); setTimeout(() => $('#contact').scrollIntoView({behavior: RM ? 'auto' : 'smooth'}), 700); },

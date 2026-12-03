@@ -54,7 +54,7 @@ export default function Contact() {
         <div className="ct-grid">
           <div className="ct-card">
             <h3>Let's work together</h3>
-            <p className="ct-sub">I'm currently available for freelance work and open to full-time opportunities. Let's build something great together.</p>
+            <p className="ct-sub">I'm currently a Software Engineer at Noor Al Qalam. Get in touch about projects, collaboration or just to connect.</p>
             <ul className="ct-list">
               {contactItems.map(({ icon: Icon, label, value, href }) => (
                 <li key={label}>

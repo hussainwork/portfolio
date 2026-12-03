@@ -1,12 +1,12 @@
 export const personal = {
   name: 'Hussain Ali',
-  title: 'Full-Stack Developer',
+  title: 'Software Engineer',
   tagline: 'I build web and mobile applications end to end — database, API and UI — and ship them with tests, documentation and CI.',
   location: 'Aali, Bahrain',
   email: 'hussainali04.dev@gmail.com',
   github: 'https://github.com/hussainwork',
   linkedin: 'https://www.linkedin.com/in/hussain-work',
-  bio: 'Full-stack developer from Bahrain with a university foundation from the University of Bahrain and two years of project-based engineering at Reboot Coding Institute (01 Edu peer-to-peer model). My recent work includes TaskFlow, a NestJS + Next.js + PostgreSQL workflow app with role-based access, automated tests and CI, and Sentra, an Odoo ERP monitored with Prometheus and Grafana where AI agents investigate incidents and a human approves every fix. I have also built systems projects in Rust and Go — an HTTP/1.1 server, a Unix shell and a TCP chat server — and Flutter apps including an end-to-end encrypted messenger and a real-time multiplayer chess game.',
+  bio: 'Software engineer at Noor Al Qalam, from Bahrain, with a university foundation from the University of Bahrain and two years of project-based engineering at Reboot Coding Institute (01 Edu peer-to-peer model). My recent work includes TaskFlow, a NestJS + Next.js + PostgreSQL workflow app with role-based access, automated tests and CI, and Sentra, an Odoo ERP monitored with Prometheus and Grafana where AI agents investigate incidents and a human approves every fix. I have also built systems projects in Rust and Go — an HTTP/1.1 server, a Unix shell and a TCP chat server — and Flutter apps including an end-to-end encrypted messenger and a real-time multiplayer chess game.',
   cvUrl: './Hussain_Ali_CV.pdf',
 }
 
@@ -385,6 +385,13 @@ export const projects = [
 ]
 
 export const experience = [
+  {
+    id: 2,
+    role: 'Software Engineer',
+    company: 'Noor Al Qalam',
+    period: 'Dec 2026 – Present',
+    points: [],
+  },
   {
     id: 1,
     role: 'IT Intern — Software & Mobile Development',

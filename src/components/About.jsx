@@ -7,7 +7,7 @@ import { personal, projects, experience } from '../data/portfolioData'
 const stats = [
   { end: projects.length, suffix: '', label: 'Projects' },
   { end: projects.filter(p => p.repo).length, suffix: '', label: 'Public Repos' },
-  { end: experience.length, suffix: '', label: 'Internship' },
+  { end: experience.length, suffix: '', label: 'Roles' },
   { end: 2, suffix: '', label: 'Institutions' },
 ]
 

@@ -25,7 +25,7 @@ export default function Footer() {
         <div className="sf-row">
           <div>
             <a href="#top" className="sf-brand">H.Ali<span style={{ color: 'var(--accent)' }}>.</span></a>
-            <p className="mono">Full-Stack Developer · Bahrain</p>
+            <p className="mono">Software Engineer · Bahrain</p>
           </div>
           <nav aria-label="Footer">
             {links.map(([label, href]) => <a key={label} href={href}>{label}</a>)}
